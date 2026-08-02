@@ -1,0 +1,11 @@
+{
+  "name": "Remix CANDDYSEX",
+  "description": "Plataforma premium de transmisiones e intimidad digital con suscripciones VIP, protección anti-grabación de pantalla, bot de vistas/comentarios y panel administrativo con roles personalizados.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

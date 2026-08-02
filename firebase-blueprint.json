@@ -1,0 +1,49 @@
+{
+  "entities": {
+    "users": {
+      "title": "users",
+      "description": "User profiles and account settings",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "username": { "type": "string" },
+        "email": { "type": "string" },
+        "role": { "type": "string" },
+        "coins": { "type": "number" },
+        "isVip": { "type": "boolean" },
+        "status": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["id", "username", "email", "role"]
+    },
+    "chat_messages": {
+      "title": "chat_messages",
+      "description": "Live stream chat messages",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "senderName": { "type": "string" },
+        "text": { "type": "string" },
+        "timestamp": { "type": "string" },
+        "isVip": { "type": "boolean" },
+        "isModel": { "type": "boolean" }
+      },
+      "required": ["senderName", "text"]
+    },
+    "payout_requests": {
+      "title": "payout_requests",
+      "description": "Payout requests for models",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "modelName": { "type": "string" },
+        "amountUSD": { "type": "number" },
+        "method": { "type": "string" },
+        "date": { "type": "string" },
+        "status": { "type": "string" }
+      },
+      "required": ["modelName", "amountUSD", "status"]
+    }
+  }
+}

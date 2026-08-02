@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .glass-panel {
+    background: rgba(19, 19, 20, 0.75);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .glass-card {
+    background: rgba(28, 27, 28, 0.85);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+  }
+
+  .neon-glow-pink:focus-within {
+    box-shadow: 0 0 15px rgba(255, 74, 141, 0.35);
+    border-color: #ff4a8d;
+  }
+
+  .btn-pulse {
+    animation: pulse-glow 2.5s infinite ease-in-out;
+  }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 0px rgba(255, 74, 141, 0); }
+  50% { box-shadow: 0 0 20px rgba(255, 74, 141, 0.45); }
+}
+
+/* Screen Protection Blur effect when watermark or anti-screen capture triggers */
+.protected-content {
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0e0e0f;
+}
+::-webkit-scrollbar-thumb {
+  background: #353436;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ff4a8d;
+}
